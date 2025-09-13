@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TipCalculator.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Spacing="25"
+            Padding="20,40">
+            <Label Text="Tip Calculator" FontSize="Title" FontAttributes="Bold"
+                   HorizontalOptions="Center"/>
+            <Label Text="Bill Amount:" FontSize="Large" FontAttributes="Bold"
+                   HorizontalOptions="Center"/>
+            <Border StrokeThickness="4">
+              <Entry x:Name="txtAmount" Keyboard="Numeric"/>
+            </Border>
+            <Label Text="Service Quality:" FontSize="Large" FontAttributes="Bold"
+                   HorizontalOptions="Center"/>
+            <HorizontalStackLayout HorizontalOptions="Center">
+                <Button x:Name="btnTip15" Text="Calculate Tip" BackgroundColor="CornflowerBlue"
+                        Margin="10,0" Clicked="Tip15_OnClicked"/>
+                <Label Text="15%" FontSize="Medium" VerticalTextAlignment="Center" FontAttributes="Bold"/>
+            </HorizontalStackLayout>
+            <HorizontalStackLayout HorizontalOptions="Center">
+                <Button x:Name="btnTip20" Text="Calculate Tip" BackgroundColor="CornflowerBlue"
+                        Margin="10,0" Clicked="Tip20_OnClicked"/>
+                <Label Text="20%" FontSize="Medium" VerticalTextAlignment="Center" FontAttributes="Bold"/>
+            </HorizontalStackLayout>
+            <HorizontalStackLayout HorizontalOptions="Center">
+                <Button x:Name="btnTip25" Text="Calculate Tip" BackgroundColor="CornflowerBlue"
+                        Margin="10,0" Clicked="Tip25_OnClicked"/>
+                <Label Text="25%" FontSize="Medium" VerticalTextAlignment="Center" FontAttributes="Bold"/>
+            </HorizontalStackLayout>
+            <Label x:Name="lblTotal" Text="Tip: $ | Total: $ " FontSize="Large" FontAttributes="Bold"
+                   HorizontalOptions="Center"/>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
+ 
